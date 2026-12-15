@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "engineering-symbol-recognition"
+version = "0.1.0"
+description = "CPU-first engineering drawing symbol recognition research prototype"
+requires-python = ">=3.10,<3.11"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "src/engineering_symbol_recognition/_dinov2/LICENSE"]
+dependencies = [
+  "numpy==2.1.2",
+  "opencv-python==4.11.0.86",
+  "Pillow==11.0.0",
+  "PyMuPDF==1.26.7",
+]
+
+[project.optional-dependencies]
+raster = ["torch==2.7.1", "torchvision==0.22.1", "ultralytics==8.4.21"]
+app = ["streamlit==1.50.0"]
+
+[project.scripts]
+symbol-recognize = "engineering_symbol_recognition.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"engineering_symbol_recognition._dinov2" = ["LICENSE"]

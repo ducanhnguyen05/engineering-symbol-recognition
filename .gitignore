@@ -1,0 +1,21 @@
+# Local environments and build output
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.browser-output/
+# Model files and local credentials
+/models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+.env*
+.streamlit/secrets.toml
+# Local evidence and machine files
+review/
+*.log
+.DS_Store

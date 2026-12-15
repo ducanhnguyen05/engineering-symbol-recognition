@@ -1,0 +1,9 @@
+# Limitations
+
+This application is a local CPU research prototype. Generic detection scores, geometry scores and embedding scores do not estimate the probability of correct electrical classification. The electrical gallery is review-only. Drawings, legends, dimensions and wires can produce irrelevant proposals. The integrated app has no independent Finnish installation accuracy claim and does not provide verified quantities.
+
+Use Standard by default for trusted local files. It applies compressed-byte, image-dimension, PDF page/geometry, tile, proposal, mask and cooperative time limits. Linux Large drawing processing is an explicit opt-in on a loopback-bound Streamlit server. A single worker per process applies a hard wall deadline, an address-space limit and bounded scratch. The app performs initial metadata inspection before dispatch. A worker slot does not coordinate across processes, and Standard has no hard worker isolation. These controls are intended for local work, not a hardened public upload service.
+
+A native PDF region still requires whole-page geometry enumeration. A PNG region still requires full Pillow decoding, with one native backing image and bounded analysis crops. Very complex files can be rejected. Whole-region tile coverage and truncation metadata describe execution and output limits, while missing targets remain possible. Increased analysis DPI or experimental saturation filtering can change the evidence and results. Filtering can remove genuine monochrome features.
+
+Real drawings and exported coordinates should be handled within their authorized scope. Browser and decoded-image libraries process complex inputs. Review dependency support and security updates before any wider distribution. The pinned release environment is a Linux x86-64 reproduction, with a specific runtime and no public deployment.

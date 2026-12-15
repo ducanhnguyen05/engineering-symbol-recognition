@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "double_socket",
+      "name": "Double socket outlet",
+      "image": "double_socket.png",
+      "sha256": "d3e67bdaed0125ec0870baee6ef7b83f1b75554b1a6ff3e91f5abbe3e02ed27b",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        211,
+        117,
+        253,
+        155
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 8,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "id": "one_way_switch",
+      "name": "Switch, 1-way",
+      "image": "one_way_switch.png",
+      "sha256": "d88ca6239c383151a81aa6387887a365a51f2c1c8e995ff31795213655527278",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        700,
+        118,
+        738,
+        155
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 8,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "id": "ceiling_light",
+      "name": "Ceiling light point",
+      "image": "ceiling_light.png",
+      "sha256": "9a28b84642589460cee89879aa642f642fff92b22b0a736ecb80d52ef377d15d",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        211,
+        233,
+        253,
+        274
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 12,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "id": "downlight",
+      "name": "Downlight",
+      "image": "downlight.png",
+      "sha256": "9070ea175040d1d434f52d6e76c1d2a3da8648cd193ebff2d052cd392d800607",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        334,
+        235,
+        375,
+        273
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 9,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "id": "wall_light",
+      "name": "Wall light",
+      "image": "wall_light.png",
+      "sha256": "65a9f2739e1ca3fcf2832de3f4bb4bd9cf97465a5342dcb97d13fe37d165671c",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        455,
+        234,
+        497,
+        273
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 8,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "id": "smoke_detector",
+      "name": "Smoke detector",
+      "image": "smoke_detector.png",
+      "sha256": "adaf0b9c44dc0396d02ef43c17732459cb4f534121b226fa1705abe76c188c76",
+      "provenance": "Innerscene electrical symbol legend, CC0-1.0, manually clipped glyph. https://www.innerscene.com/tools/library/drawings/electrical-symbol-legend-ad26ddb6",
+      "source_bbox_pdf_pt_xy_down": [
+        943,
+        232,
+        985,
+        274
+      ],
+      "electrical_meaning_verified": false,
+      "native_short_pt": 12,
+      "scales": [
+        0.6,
+        1,
+        1.5
+      ],
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    }
+  ]
+}

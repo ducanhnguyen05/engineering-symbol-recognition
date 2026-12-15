@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "Trusted local CPU slots. Weights are provisioned outside the checkout.",
+  "artifacts": [
+    {
+      "id": "phase14-v100-a17",
+      "task": "detection",
+      "framework": "ultralytics-8.4.21",
+      "architecture": "YOLOv8n",
+      "classes": [
+        "symbol"
+      ],
+      "seed": 17,
+      "optimizer_updates": 1500,
+      "format": "raw_update_final state_dict and YAML",
+      "bytes": 12200042,
+      "sha256": "6958998992886ce5164679937d7370ed639760e89a76c7608d9bbe35cc0a438e",
+      "acquisition": "Authorized local file only",
+      "redistribution": "held"
+    },
+    {
+      "id": "phase14-v100-b17",
+      "task": "instance_segmentation",
+      "framework": "ultralytics-8.4.21",
+      "architecture": "YOLOv8n-seg",
+      "classes": [
+        "symbol"
+      ],
+      "seed": 17,
+      "optimizer_updates": 1500,
+      "format": "raw_update_final state_dict and YAML",
+      "bytes": 13233372,
+      "sha256": "b0c90b50258ecc1a2103f1ff985835408862d2f8c9e020329eead85f681b8131",
+      "acquisition": "Authorized local file only",
+      "redistribution": "held"
+    },
+    {
+      "id": "dinov2-vits14",
+      "task": "visual_retrieval",
+      "architecture": "ViT-S/14 without registers",
+      "license": "Apache-2.0",
+      "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "source_archive_sha256": "c27dcdaf50e9fb5bbdf2bb529da357716372e19c6afab17d5350f3f0094aed4b",
+      "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "bytes": 88283115,
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "redistribution": "Eligible upstream with terms; plan uses explicit verified publisher download",
+      "preprocessing": {
+        "view": "feathered grayscale",
+        "frame_px": 112,
+        "padding_px": 4,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "embedding": "L2-normalized CLS"
+      }
+    }
+  ],
+  "local_slots": {
+    "directory_env": "ESR_MODEL_DIR",
+    "phase14-v100-a17": "A17.pt",
+    "phase14-v100-b17": "B17.pt",
+    "dinov2-vits14": "dinov2_vits14_pretrain.pth"
+  }
+}

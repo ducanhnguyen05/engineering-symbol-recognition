@@ -1,0 +1,407 @@
+{
+  "coordinate_frame": "unrotated crop-relative PDF points; top-left origin",
+  "document_hashes": {
+    "vector": "10bd6a029fb942e5b8c163931567e9fc32a606c1b0f79af59cc65752c6bb84f8",
+    "raster_only": "4981a0e87277b90ff874e780dad6b89979b176d512e12de11efa84be131ba636"
+  },
+  "reviewed_scope": "one authored abstract sheet",
+  "pages": [
+    {
+      "page": 1,
+      "target_free_region_pdf_pt": [
+        413,
+        358,
+        539,
+        399
+      ],
+      "annotations": [
+        {
+          "id": "fx01",
+          "reference": "p001_fx-101_left_01",
+          "authored_category": "abstract_fork",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            82.76562499999999,
+            83.9687499435764,
+            115.296875,
+            110.73437505642362
+          ],
+          "anchor_pdf_pt": [
+            98,
+            100
+          ],
+          "ports_pdf_pt": [
+            [
+              82.99999999999999,
+              107.5
+            ],
+            [
+              107.75,
+              84.25000000000001
+            ],
+            [
+              115.25,
+              97.0
+            ]
+          ],
+          "rotation_ccw_degrees": 0,
+          "relative_scale": 0.75,
+          "connected": true
+        },
+        {
+          "id": "fx02",
+          "reference": "p001_fx-103_left_01",
+          "authored_category": "abstract_step",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            207.87499996296293,
+            88.1875,
+            230.625000037037,
+            120.0
+          ],
+          "anchor_pdf_pt": [
+            221,
+            101
+          ],
+          "ports_pdf_pt": [
+            [
+              223.0,
+              120.0
+            ]
+          ],
+          "rotation_ccw_degrees": 90,
+          "relative_scale": 1,
+          "connected": false
+        },
+        {
+          "id": "fx03",
+          "reference": "p001_fx-104_right_01",
+          "authored_category": "abstract_marked_box",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            341.71874979166665,
+            60.98436927795414,
+            368.2812502083333,
+            119.73436927795414
+          ],
+          "anchor_pdf_pt": [
+            355,
+            91
+          ],
+          "ports_pdf_pt": [
+            [
+              351.24999999999994,
+              60.99999046325685
+            ],
+            [
+              356.25,
+              119.74999046325685
+            ]
+          ],
+          "rotation_ccw_degrees": 270,
+          "relative_scale": 1.25,
+          "connected": true
+        },
+        {
+          "id": "fx04",
+          "reference": "p001_fx-102_left_01",
+          "authored_category": "abstract_loop",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            452.375,
+            90.93750003472219,
+            491.25,
+            114.37499996527775
+          ],
+          "anchor_pdf_pt": [
+            468,
+            102
+          ],
+          "ports_pdf_pt": [
+            [
+              491.00000000000006,
+              105.0
+            ]
+          ],
+          "rotation_ccw_degrees": 0,
+          "relative_scale": 1,
+          "connected": false
+        },
+        {
+          "id": "fx05",
+          "reference": "p001_fx-104_right_01",
+          "authored_category": "abstract_marked_box",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            87.75937843322751,
+            186.03124987500001,
+            123.00937843322751,
+            201.968750125
+          ],
+          "anchor_pdf_pt": [
+            105,
+            194
+          ],
+          "ports_pdf_pt": [
+            [
+              123.00000572204588,
+              191.74999999999997
+            ],
+            [
+              87.75000572204588,
+              194.75
+            ]
+          ],
+          "rotation_ccw_degrees": 180,
+          "relative_scale": 0.75,
+          "connected": false
+        },
+        {
+          "id": "fx06",
+          "reference": "p001_fx-102_left_01",
+          "authored_category": "abstract_loop",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            212.17187504340274,
+            163.9375,
+            241.46874995659718,
+            212.53125
+          ],
+          "anchor_pdf_pt": [
+            226,
+            193
+          ],
+          "ports_pdf_pt": [
+            [
+              229.75,
+              164.24999999999997
+            ]
+          ],
+          "rotation_ccw_degrees": 90,
+          "relative_scale": 1.25,
+          "connected": true
+        },
+        {
+          "id": "fx07",
+          "reference": "p001_fx-101_left_01",
+          "authored_category": "abstract_fork",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            390.62499992476853,
+            172.9375,
+            426.31250007523147,
+            216.3125
+          ],
+          "anchor_pdf_pt": [
+            412,
+            196
+          ],
+          "ports_pdf_pt": [
+            [
+              422.0,
+              216.0
+            ],
+            [
+              391.0,
+              183.0
+            ],
+            [
+              408.0,
+              173.0
+            ]
+          ],
+          "rotation_ccw_degrees": 90,
+          "relative_scale": 1,
+          "connected": true
+        },
+        {
+          "id": "fx08",
+          "reference": "p001_fx-105_left_02",
+          "authored_category": "abstract_pair",
+          "known_in_primary_registry": false,
+          "source_box_pdf_pt": [
+            494.875,
+            174.87500004861113,
+            530.125,
+            191.6874999513889
+          ],
+          "anchor_pdf_pt": [
+            512,
+            184
+          ],
+          "ports_pdf_pt": [
+            [
+              529.0,
+              190.0
+            ]
+          ],
+          "rotation_ccw_degrees": 0,
+          "relative_scale": 1,
+          "connected": false
+        },
+        {
+          "id": "fx09",
+          "reference": "p001_fx-103_left_01",
+          "authored_category": "abstract_step",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            84.984375,
+            289.96874995370376,
+            124.75,
+            318.40625004629635
+          ],
+          "anchor_pdf_pt": [
+            101,
+            302
+          ],
+          "ports_pdf_pt": [
+            [
+              124.75,
+              299.5
+            ]
+          ],
+          "rotation_ccw_degrees": 180,
+          "relative_scale": 1.25,
+          "connected": true
+        },
+        {
+          "id": "fx10",
+          "reference": "p001_fx-101_left_01",
+          "authored_category": "abstract_fork",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            221.10937490596066,
+            275.609375,
+            265.71875009403936,
+            329.828125
+          ],
+          "anchor_pdf_pt": [
+            239,
+            301
+          ],
+          "ports_pdf_pt": [
+            [
+              226.5,
+              276.0
+            ],
+            [
+              265.25,
+              317.25
+            ],
+            [
+              244.00000000000003,
+              329.75
+            ]
+          ],
+          "rotation_ccw_degrees": 270,
+          "relative_scale": 1.25,
+          "connected": false
+        },
+        {
+          "id": "fx11",
+          "reference": "p001_fx-104_right_01",
+          "authored_category": "abstract_marked_box",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            379.37499983333333,
+            279.01250457763666,
+            400.62500016666667,
+            326.01250457763666
+          ],
+          "anchor_pdf_pt": [
+            390,
+            302
+          ],
+          "ports_pdf_pt": [
+            [
+              393.00000000000006,
+              326.0000076293945
+            ],
+            [
+              389.0,
+              279.0000076293945
+            ]
+          ],
+          "rotation_ccw_degrees": 90,
+          "relative_scale": 1,
+          "connected": false
+        },
+        {
+          "id": "fx12",
+          "reference": "p001_fx-103_left_01",
+          "authored_category": "abstract_step",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            479.75,
+            288.1562499722222,
+            503.609375,
+            305.21875002777773
+          ],
+          "anchor_pdf_pt": [
+            494,
+            298
+          ],
+          "ports_pdf_pt": [
+            [
+              479.75,
+              299.5
+            ]
+          ],
+          "rotation_ccw_degrees": 0,
+          "relative_scale": 0.75,
+          "connected": false
+        },
+        {
+          "id": "fx13",
+          "reference": "p001_fx-102_left_01",
+          "authored_category": "abstract_loop",
+          "known_in_primary_registry": true,
+          "source_box_pdf_pt": [
+            298.5625,
+            243.71875002604168,
+            327.71875,
+            261.2968749739583
+          ],
+          "anchor_pdf_pt": [
+            316,
+            253
+          ],
+          "ports_pdf_pt": [
+            [
+              298.75,
+              250.75
+            ]
+          ],
+          "rotation_ccw_degrees": 180,
+          "relative_scale": 0.75,
+          "connected": false
+        },
+        {
+          "id": "fx14",
+          "reference": "p001_fx-105_left_02",
+          "authored_category": "abstract_pair",
+          "known_in_primary_registry": false,
+          "source_box_pdf_pt": [
+            44.593750060763895,
+            223.34375000000003,
+            65.60937493923612,
+            267.40625
+          ],
+          "anchor_pdf_pt": [
+            56,
+            246
+          ],
+          "ports_pdf_pt": [
+            [
+              63.499999999999986,
+              224.75000000000003
+            ]
+          ],
+          "rotation_ccw_degrees": 90,
+          "relative_scale": 1.25,
+          "connected": true
+        }
+      ]
+    }
+  ]
+}

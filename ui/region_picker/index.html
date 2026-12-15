@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+body { margin: 0; overflow: hidden; background: transparent; }
+.surface { position: relative; touch-action: none; user-select: none; cursor: crosshair; }
+img { display: block; width: 100%; pointer-events: none; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<div class="surface" id="surface">
+  <img id="preview" alt="Drawing preview">
+  <canvas id="selection" aria-label="Drag to select a drawing region"></canvas>
+</div>
+<script>
+"use strict";
+const surface = document.getElementById("surface");
+const image = document.getElementById("preview");
+const canvas = document.getElementById("selection");
+const context = canvas.getContext("2d");
+let anchor = null;
+let rectangle = null;
+
+function send(type, fields) {
+  window.parent.postMessage({isStreamlitMessage: true, type, ...fields}, "*");
+}
+
+function draw() {
+  const size = surface.getBoundingClientRect();
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.max(1, Math.round(size.width * ratio));
+  canvas.height = Math.max(1, Math.round(size.height * ratio));
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  if (!rectangle) return;
+  const [x0, y0, x1, y1] = rectangle;
+  const left = size.width * x0;
+  const top = size.height * y0;
+  const width = size.width * (x1 - x0);
+  const height = size.height * (y1 - y0);
+  context.fillStyle = "rgba(141,185,240,.25)";
+  context.strokeStyle = "#20578d";
+  context.lineWidth = 2;
+  context.fillRect(left, top, width, height);
+  context.strokeRect(left, top, width, height);
+}
+
+function position(event) {
+  const size = surface.getBoundingClientRect();
+  const clip = n => Math.min(1, Math.max(0, n));
+  return [clip((event.clientX - size.left) / size.width), clip((event.clientY - size.top) / size.height)];
+}
+
+function drag(event) {
+  if (!anchor) return;
+  const [x, y] = position(event);
+  rectangle = [Math.min(anchor[0], x), Math.min(anchor[1], y),
+               Math.max(anchor[0], x), Math.max(anchor[1], y)];
+  draw();
+}
+
+canvas.addEventListener("pointerdown", event => {
+  if (event.button !== 0) return;
+  anchor = position(event);
+  canvas.setPointerCapture(event.pointerId);
+  drag(event);
+});
+canvas.addEventListener("pointermove", drag);
+canvas.addEventListener("pointerup", event => {
+  if (!anchor) return;
+  drag(event);
+  anchor = null;
+  if (rectangle[2] - rectangle[0] > .002 && rectangle[3] - rectangle[1] > .002) {
+    send("streamlit:setComponentValue", {value: rectangle, dataType: "json"});
+  }
+});
+canvas.addEventListener("pointercancel", () => { anchor = null; });
+new ResizeObserver(() => {
+  draw();
+  send("streamlit:setFrameHeight", {height: Math.ceil(surface.getBoundingClientRect().height)});
+}).observe(surface);
+
+window.addEventListener("message", event => {
+  if (event.source !== window.parent || event.data.type !== "streamlit:render") return;
+  const args = event.data.args;
+  rectangle = args.rectangle || null;
+  if (image.getAttribute("src") !== args.preview) image.src = args.preview;
+  draw();
+});
+send("streamlit:componentReady", {apiVersion: 1});
+</script>
+</body>
+</html>

@@ -1,0 +1,782 @@
+{
+  "purpose": "Metadata inventory, with compliance reviewed independently.",
+  "dependencies": [
+    {
+      "package": "altair",
+      "version": "5.5.0",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "altair-5.5.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "attrs",
+      "version": "26.1.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "attrs-26.1.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "blinker",
+      "version": "1.9.0",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "blinker-1.9.0.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "cachetools",
+      "version": "6.2.6",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "cachetools-6.2.6.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "certifi",
+      "version": "2026.11.20",
+      "scope": "CPU lock",
+      "declared_license": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "wheel_notice_files": [
+        "certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "3.5.3",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "charset_normalizer-3.5.3.dist-info/licenses/",
+        "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "click",
+      "version": "8.5.1",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "click-8.5.1.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "contourpy",
+      "version": "1.3.2",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "contourpy-1.3.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "cycler",
+      "version": "0.12.1",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "cycler-0.12.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "einops",
+      "version": "0.8.1",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "einops-0.8.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "filelock",
+      "version": "4.1.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "filelock-4.1.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "fonttools",
+      "version": "4.65.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "fonttools-4.65.0.dist-info/licenses/",
+        "fonttools-4.65.0.dist-info/licenses/LICENSE",
+        "fonttools-4.65.0.dist-info/licenses/LICENSE.external"
+      ]
+    },
+    {
+      "package": "fsspec",
+      "version": "2026.9.0",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "fsspec-2026.9.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "gitdb",
+      "version": "4.0.12",
+      "scope": "CPU lock",
+      "declared_license": "BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "gitdb-4.0.12.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "GitPython",
+      "version": "3.2.1",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "gitpython-3.2.1.dist-info/licenses/AUTHORS",
+        "gitpython-3.2.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "idna",
+      "version": "3.22",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "idna-3.22.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "package": "Jinja2",
+      "version": "3.1.6",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "jsonschema",
+      "version": "4.26.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "jsonschema-4.26.0.dist-info/licenses/COPYING"
+      ]
+    },
+    {
+      "package": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING"
+      ]
+    },
+    {
+      "package": "kiwisolver",
+      "version": "1.5.1",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "kiwisolver-1.5.1.dist-info/licenses/",
+        "kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "MarkupSafe",
+      "version": "3.0.3",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "markupsafe-3.0.3.dist-info/licenses/",
+        "markupsafe-3.0.3.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.10.9",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "wheel_notice_files": [
+        "matplotlib-3.10.9.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "mpmath",
+      "version": "1.3.0",
+      "scope": "CPU lock",
+      "declared_license": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "mpmath-1.3.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "narwhals",
+      "version": "2.30.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "narwhals-2.30.0.dist-info/licenses/",
+        "narwhals-2.30.0.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "package": "networkx",
+      "version": "3.4.2",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "networkx-3.4.2.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "numpy",
+      "version": "2.1.2",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "numpy-2.1.2.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "opencv-python",
+      "version": "4.11.0.86",
+      "scope": "CPU lock",
+      "declared_license": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": [
+        "opencv_python-4.11.0.86.dist-info/LICENSE.txt",
+        "opencv_python-4.11.0.86.dist-info/LICENSE-3RD-PARTY.txt"
+      ]
+    },
+    {
+      "package": "packaging",
+      "version": "25.0",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "packaging-25.0.dist-info/licenses/LICENSE",
+        "packaging-25.0.dist-info/licenses/LICENSE.APACHE",
+        "packaging-25.0.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "package": "pandas",
+      "version": "2.3.3",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "pandas-2.3.3.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "pillow",
+      "version": "11.0.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT-CMU",
+      "license_classifiers": [
+        "License :: OSI Approved :: CMU License (MIT-CMU)"
+      ],
+      "wheel_notice_files": [
+        "pillow-11.0.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "pip",
+      "version": "25.1.1",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "pip-25.1.1.dist-info/licenses/AUTHORS.txt",
+        "pip-25.1.1.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "polars",
+      "version": "2.0.0",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "polars-2.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "polars-runtime-32",
+      "version": "2.0.0",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "polars_runtime_32-2.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "protobuf",
+      "version": "6.33.6",
+      "scope": "CPU lock",
+      "declared_license": "3-Clause BSD License",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "protobuf-6.33.6.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "psutil",
+      "version": "7.2.2",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "psutil-7.2.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "pyarrow",
+      "version": "25.0.1",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "pyarrow-25.0.1.dist-info/licenses/",
+        "pyarrow-25.0.1.dist-info/licenses/LICENSE.txt",
+        "pyarrow-25.0.1.dist-info/licenses/NOTICE.txt"
+      ]
+    },
+    {
+      "package": "pydeck",
+      "version": "0.9.4",
+      "scope": "CPU lock",
+      "declared_license": "Apache License 2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "pydeck-0.9.4.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "PyMuPDF",
+      "version": "1.26.7",
+      "scope": "CPU lock",
+      "declared_license": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "pymupdf-1.26.7.dist-info/COPYING"
+      ]
+    },
+    {
+      "package": "pyparsing",
+      "version": "3.3.3",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "pyparsing-3.3.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "python-dateutil",
+      "version": "3.0.0",
+      "scope": "CPU lock",
+      "declared_license": "Dual License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": [
+        "python_dateutil-3.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "pytz",
+      "version": "2026.6",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "pytz-2026.6.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "PyYAML",
+      "version": "6.0.4",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "pyyaml-6.0.4.dist-info/licenses/",
+        "pyyaml-6.0.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "referencing",
+      "version": "0.37.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "referencing-0.37.0.dist-info/licenses/COPYING"
+      ]
+    },
+    {
+      "package": "requests",
+      "version": "2.34.2",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": [
+        "requests-2.34.2.dist-info/licenses/LICENSE",
+        "requests-2.34.2.dist-info/licenses/NOTICE"
+      ]
+    },
+    {
+      "package": "rpds-py",
+      "version": "0.30.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "rpds_py-0.30.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "scipy",
+      "version": "1.15.3",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "scipy-1.15.3.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "setuptools",
+      "version": "80.9.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "setuptools/_vendor/platformdirs-4.2.2.dist-info/licenses/LICENSE",
+        "setuptools-80.9.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "setuptools/_vendor/importlib_metadata-8.0.0.dist-info/LICENSE",
+        "setuptools/_vendor/inflect-7.3.1.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.collections-5.1.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.context-5.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.functools-4.0.1.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.text-3.12.1.dist-info/LICENSE",
+        "setuptools/_vendor/more_itertools-10.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE.APACHE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE.BSD",
+        "setuptools/_vendor/tomli-2.0.1.dist-info/LICENSE",
+        "setuptools/_vendor/typeguard-4.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/typing_extensions-4.12.2.dist-info/LICENSE",
+        "setuptools/_vendor/wheel-0.45.1.dist-info/LICENSE.txt",
+        "setuptools/_vendor/zipp-3.19.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "six",
+      "version": "1.17.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "six-1.17.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "smmap",
+      "version": "5.0.3",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "smmap-5.0.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "streamlit",
+      "version": "1.50.0",
+      "scope": "CPU lock",
+      "declared_license": "Apache License 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": []
+    },
+    {
+      "package": "sympy",
+      "version": "1.14.0",
+      "scope": "CPU lock",
+      "declared_license": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "sympy-1.14.0.dist-info/licenses/AUTHORS",
+        "sympy-1.14.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "tenacity",
+      "version": "9.2.1",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "tenacity-9.2.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "toml",
+      "version": "0.10.2",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "toml-0.10.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "torch",
+      "version": "2.7.1+cpu",
+      "scope": "CPU lock",
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "wheel_notice_files": [
+        "torch-2.7.1+cpu.dist-info/LICENSE",
+        "torch-2.7.1+cpu.dist-info/NOTICE"
+      ]
+    },
+    {
+      "package": "torchvision",
+      "version": "0.22.1+cpu",
+      "scope": "CPU lock",
+      "declared_license": "BSD",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "torchvision-0.22.1+cpu.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "tornado",
+      "version": "6.5.10",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": [
+        "tornado-6.5.10.dist-info/licenses/",
+        "tornado-6.5.10.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "scope": "CPU lock",
+      "declared_license": "PSF-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "tzdata",
+      "version": "2026.6",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "tzdata-2026.6.dist-info/licenses/LICENSE",
+        "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ]
+    },
+    {
+      "package": "ultralytics",
+      "version": "8.4.21",
+      "scope": "CPU lock",
+      "declared_license": "AGPL-3.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)"
+      ],
+      "wheel_notice_files": [
+        "ultralytics-8.4.21.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "ultralytics-thop",
+      "version": "2.2.5",
+      "scope": "CPU lock",
+      "declared_license": "AGPL-3.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)"
+      ],
+      "wheel_notice_files": [
+        "ultralytics_thop-2.2.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "urllib3",
+      "version": "2.8.0",
+      "scope": "CPU lock",
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "watchdog",
+      "version": "6.0.0",
+      "scope": "CPU lock",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "wheel_notice_files": [
+        "watchdog-6.0.0.dist-info/COPYING",
+        "watchdog-6.0.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "package": "wheel",
+      "version": "0.45.1",
+      "scope": "CPU lock",
+      "declared_license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "wheel-0.45.1.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "package": "greenlet",
+      "version": "3.5.6",
+      "scope": "browser verification only",
+      "declared_license": "MIT AND PSF-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "greenlet-3.5.6.dist-info/licenses/",
+        "greenlet-3.5.6.dist-info/licenses/LICENSE",
+        "greenlet-3.5.6.dist-info/licenses/LICENSE.PSF"
+      ]
+    },
+    {
+      "package": "playwright",
+      "version": "1.55.0",
+      "scope": "browser verification only",
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [],
+      "wheel_notice_files": [
+        "playwright-1.55.0.dist-info/licenses/",
+        "playwright-1.55.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "package": "pyee",
+      "version": "13.0.1",
+      "scope": "browser verification only",
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "wheel_notice_files": [
+        "pyee-13.0.1.dist-info/licenses/LICENSE"
+      ]
+    }
+  ]
+}

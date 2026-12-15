@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "abstract_fork",
+      "name": "Fork",
+      "image": "abstract_fork.png",
+      "sha256": "dc69ba9b52c0359e6d1da325565bb0f829e86980e650b8696e53f321ad8a9688",
+      "mask": "abstract_fork_mask.png",
+      "mask_sha256": "57857412e382242e4d57285804f7e91a9899103086fa8de84d75298a68e384ed",
+      "family": "p001_fx-101_left_01_family",
+      "electrical_meaning": null,
+      "provenance": "Independently authored Phase 9 fixture, asset p001_fx-101_left_01; local review use",
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "visual_rotations_ccw": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "scales": [
+        0.75,
+        1,
+        1.25
+      ],
+      "native_short_pt": 35.6875
+    },
+    {
+      "id": "abstract_step",
+      "name": "Step",
+      "image": "abstract_step.png",
+      "sha256": "9a49acda201dd20385556cdf1111dd2264c2dbb24a36822e222d845b2ade2808",
+      "mask": "abstract_step_mask.png",
+      "mask_sha256": "ae3e8ea037d58fe1899a9b67b6877674d66c2f99e345df75f083ed371cbfb860",
+      "family": "p001_fx-103_left_01_family",
+      "electrical_meaning": null,
+      "provenance": "Independently authored Phase 9 fixture, asset p001_fx-103_left_01; local review use",
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "visual_rotations_ccw": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "scales": [
+        0.75,
+        1,
+        1.25
+      ],
+      "native_short_pt": 22.75
+    },
+    {
+      "id": "abstract_marked_box",
+      "name": "Marked Box",
+      "image": "abstract_marked_box.png",
+      "sha256": "2e0e1d0f4ae5cc60b25be59429ee2683f34b1761fbaf0b08fa763eda62472dfc",
+      "mask": "abstract_marked_box_mask.png",
+      "mask_sha256": "d08fc2a2096cf7fdebbe53ee558e817fdb939789a68d05eb52b8cbbf9cc953d8",
+      "family": "p001_fx-104_right_01_family",
+      "electrical_meaning": null,
+      "provenance": "Independently authored Phase 9 fixture, asset p001_fx-104_right_01; local review use",
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "visual_rotations_ccw": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "scales": [
+        0.75,
+        1,
+        1.25
+      ],
+      "native_short_pt": 21.25
+    },
+    {
+      "id": "abstract_loop",
+      "name": "Loop",
+      "image": "abstract_loop.png",
+      "sha256": "8c4419be213b720e765db8b3d0a36e59011b8f52319356e044b989b3eafd571a",
+      "mask": "abstract_loop_mask.png",
+      "mask_sha256": "fb5bd0d6420e48ac0f355e8568c04b208ac5a11b11d9e7b53a9f0a844c97ceef",
+      "family": "p001_fx-102_left_01_family",
+      "electrical_meaning": null,
+      "provenance": "Independently authored Phase 9 fixture, asset p001_fx-102_left_01; local review use",
+      "rotations_ccw": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "visual_rotations_ccw": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "scales": [
+        0.75,
+        1,
+        1.25
+      ],
+      "native_short_pt": 23.4375
+    }
+  ]
+}

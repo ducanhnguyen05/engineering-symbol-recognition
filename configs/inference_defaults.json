@@ -1,0 +1,19 @@
+{
+  "purpose": "Readable snapshot. The application uses the policy in options.py and raster.py.",
+  "default_profile": "standard",
+  "pdf_analysis_dpi_default": 144,
+  "experimental_pdf_analysis_dpi": [288, 432],
+  "raster_resolution": "original source pixels",
+  "detection_confidence": {"default": 0.05, "range": [0.05, 0.95]},
+  "raster_nms_iou": 0.6,
+  "tile_px": 640,
+  "tile_stride_px": 512,
+  "tile_batch": 8,
+  "preview_limit": {"pixels": 3000000, "edge_px": 2500},
+  "max_pdf_pages": 50,
+  "standard": {"upload_mib": 20, "image_mpx": 28, "image_edge_px": 8200, "pdf_region_mpx": 48, "pdf_region_edge_px": 8200, "pdf_records": 60000, "pdf_primitives": 240000, "planned_tiles": 192, "final_candidates": 300, "cooperative_seconds": 120},
+  "local_linux_large": {"upload_mib": 40, "image_mpx": 250, "image_edge_px": 20000, "pdf_region_mpx": 250, "pdf_region_edge_px": 23000, "pdf_records": 150000, "pdf_primitives": 480000, "planned_tiles": 1024, "final_candidates": 300, "hard_seconds": 180, "address_space_gib": 10, "workers_per_process": 1},
+  "large_opt_in": "ESR_ENABLE_LARGE=1 on a loopback-bound app; explicit local CLI profile",
+  "uploaded_references_default": "none",
+  "experimental_color_default": "off"
+}

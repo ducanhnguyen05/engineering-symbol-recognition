@@ -1,0 +1,22 @@
+flowchart TD
+    Input["PDF / PNG / JPEG"] --> Ingress["Validate and preview · choose page and region"]
+    subgraph Core["Standalone Python inference engine"]
+        Ingress --> Vector["Native PDF geometry"]
+        Ingress --> Detection["YOLOv8n detection"]
+        Ingress --> Segmentation["YOLOv8n-seg instance segmentation"]
+        Vector --> VectorMatch["Local geometry matching"]
+        Detection --> DetectionMatch["Candidate crops · geometry matching"]
+        Segmentation --> SegmentMatch["Fractional masks · feathered crops · DINOv2 and geometry"]
+        VectorMatch --> Decision["Accepted · uncertain · unknown · unevaluated"]
+        DetectionMatch --> Decision
+        SegmentMatch --> Decision
+        Decision --> Records["Structured results · original coordinates"]
+    end
+    Records --> Streamlit["Streamlit visualization"]
+    Records --> Export["JSON / CSV export"]
+    classDef in fill:#8DB9F0,stroke:#365f8f,color:#202638;
+    classDef route fill:#E9E8F8,stroke:#777490,color:#202638;
+    classDef result fill:#F5B69E,stroke:#9b593f,color:#202638;
+    class Input,Ingress in;
+    class Vector,Detection,Segmentation,VectorMatch,DetectionMatch,SegmentMatch route;
+    class Decision,Records,Streamlit,Export result;
