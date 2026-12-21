@@ -93,7 +93,8 @@ def picker(preview, document_identity):
         encoded = (identity, _component_image(preview.image))
         st.session_state["region_component_image"] = encoded
     data = _picker(preview=encoded[1], rectangle=rectangle, key=f"picker_{identity}_{epoch}", default=None)
-    if data is not None and len(data) == 4:
+    if (isinstance(data, list) and len(data) == 4
+            and all(type(value) in (float, int) and 0 <= value <= 1 for value in data)):
         raw = _from_preview(metadata, data)
         sw, sh = metadata["source_dimensions"]
         selected = tuple(round(max(0., min(limit, coordinate)), 5)
@@ -117,7 +118,7 @@ def region_outline(image, metadata, color="#20578d"):
     return frame
 
 
-def select_options(preview, profile, mode):
+def select_options(preview, profile, mode, *, public_demo=False):
     metadata = preview.metadata
     sw, sh = metadata["source_dimensions"]
     selected = st.sidebar.radio("Processing region", ("Entire page", "Selected region"),
@@ -144,7 +145,9 @@ def select_options(preview, profile, mode):
             region = current
     raster = mode != "vector"
     confidence, dpi, saturation = .05, 144, None
-    if metadata["source_coordinate_system"].startswith("pdf"):
+    if public_demo:
+        st.sidebar.caption("Analysis resolution · 144 DPI")
+    elif metadata["source_coordinate_system"].startswith("pdf"):
         choices = []
         for resolution in (144, 288, 432):
             try:
@@ -165,10 +168,11 @@ def select_options(preview, profile, mode):
     if raster:
         confidence = st.sidebar.slider("Detection confidence", .05, .95, .05, step=.01,
                                        help="Higher thresholds may reduce irrelevant proposals and miss real symbols.")
-    with st.sidebar.expander("Experimental color filter"):
-        if st.checkbox("Keep saturated ink", key="drawing_color"):
-            saturation = st.slider("Minimum saturation", .05, .95, .25, step=.05)
-            st.caption("Color can occur in wiring or background geometry. Monochrome strokes may disappear.")
+    if not public_demo:
+        with st.sidebar.expander("Experimental color filter"):
+            if st.checkbox("Keep saturated ink", key="drawing_color"):
+                saturation = st.slider("Minimum saturation", .05, .95, .25, step=.05)
+                st.caption("Color can occur in wiring or background geometry. Monochrome strokes may disappear.")
     settings = AnalysisOptions(profile, dpi, confidence, region, saturation)
     estimate = None
     if selected and region is None:

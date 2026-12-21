@@ -23,16 +23,30 @@ Segmentation on the Innerscene apartment sheet using an authorized B17 checkpoin
 
 On the historical ELINA benchmark at IoU .50, classical localization reached **32.63% recall**, with **36.74 false candidates per scene**. Learned segmentation averaged **84.04% recall** and **1.92 false candidates per scene** across three seeds. In same-box foreground isolation, the classical, default learned and alternate native learned projections had mask IoUs of **.331**, **.596** and **.615**, respectively. These are historical aggregate results rather than application accuracy measurements. [Evaluation and benchmark context](docs/evaluation.md).
 
-## Quick start
+## Public demo branch
+
+The default entrypoint runs live Vector analysis on the built-in PDF samples at 144 DPI. Select a region, inspect geometric reference evidence and download source coordinates. See **Research results** for the approved captures of local detection and segmentation. [Community Cloud settings and verification](STREAMLIT_CLOUD_DEPLOYMENT.md).
+
+```bash
+python3.12 -m venv .venv-cloud
+. .venv-cloud/bin/activate
+python -m pip install --only-binary=:all: -r requirements.txt
+python -m pip check
+python -m streamlit run app.py --server.address=127.0.0.1
+```
+
+Open `http://127.0.0.1:8501`. Select **Sample A · Native vector drawing**, then **Run analysis**. The electrical samples use review-only reference suggestions.
+
+## Full local application
 
 Linux x86-64 and CPython 3.10 with venv support and the system libraries needed by OpenCV. Install the hash-pinned CPU environment and launch locally:
 
 ```bash
 python3.10 -m venv .venv
 . .venv/bin/activate
-python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
+python -m pip install --only-binary=:all: --require-hashes -r requirements-local-py310.txt
 python -m pip install --no-deps --no-build-isolation .
-python -m streamlit run app.py --server.address=127.0.0.1
+python -m streamlit run app.py --server.address=127.0.0.1 --server.maxUploadSize=20 -- --local
 ```
 
 Open `http://127.0.0.1:8501`. Select **Sample A · Native vector drawing**, then **Vector recognition** and **Run analysis**. For a realistic checkpoint-free example use **Electrical · Apartment plan**. The [guide](docs/user_guide.md) covers optional Large mode, unverified Windows and macOS instructions, and the [local Docker recipe](docs/user_guide.md#docker-recipe-for-local-evaluation). Docker runtime testing remains pending.
@@ -41,7 +55,9 @@ Open `http://127.0.0.1:8501`. Select **Sample A · Native vector drawing**, then
 
 Vector relies on native drawing geometry and can inspect a supplied reference gallery. Raster detection requires **A17**. Raster segmentation requires **B17**, with official **DINOv2 ViT-S/14** for visual reference retrieval. Configure `ESR_MODEL_DIR` to an authorized directory outside this repository. [Exact files and hashes](docs/model_setup.md).
 
-## Tests
+## Full local test suite
+
+Run in the Python 3.10 environment above.
 
 ```bash
 python -B -m unittest discover -s tests -v

@@ -1,6 +1,6 @@
 # Verification commands
 
-Use Linux x86-64 with the CPU lock and a fresh environment. The full engine suite uses the pinned raster libraries even when private weights are absent. Run it twice:
+Use Linux x86-64 with [the Python 3.10 CPU lock](../requirements-local-py310.txt) and a fresh environment. See the [deployment guide](../STREAMLIT_CLOUD_DEPLOYMENT.md) for the public demo checks. The full engine suite uses the pinned raster libraries even when private weights are absent. Run it twice:
 
 ```bash
 env -u ESR_MODEL_DIR python -B -m unittest discover -s tests -v
@@ -13,9 +13,9 @@ For the browser tests, install the separate browser lock and Chromium. Start two
 python -m pip install --require-hashes -r requirements-browser.txt
 python -m playwright install chromium
 ESR_ENABLE_LARGE=1 ESR_MODEL_DIR=/path/to/authorized-models \
-  python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.maxUploadSize=40
+  python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.maxUploadSize=40 -- --local
 env -u ESR_ENABLE_LARGE -u ESR_MODEL_DIR \
-  python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502
+  python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502 --server.maxUploadSize=20 -- --local
 ```
 
 Run browser checks from the repository root and keep generated evidence out of the checkout:

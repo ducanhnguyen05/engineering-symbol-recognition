@@ -9,7 +9,7 @@ Keep confidence .05 to reproduce the historical learned operating point. Higher 
 ## Expanded local mode on Linux
 
 ```bash
-ESR_ENABLE_LARGE=1 python -m streamlit run app.py --server.address=127.0.0.1 --server.maxUploadSize=40
+ESR_ENABLE_LARGE=1 python -m streamlit run app.py --server.address=127.0.0.1 --server.maxUploadSize=40 -- --local
 ```
 
 Select **Large drawing** in the sidebar. It runs one bounded worker at a time and shows progress and a cancel action. For large input, begin with a small region. The Docker recipe uses Standard because the process binds to the container interface and Large checks the app's bind address.
@@ -24,7 +24,7 @@ Windows PowerShell:
 py -3.10 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu
 .\.venv\Scripts\python.exe -m pip install '.[app,raster]'
-.\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.maxUploadSize=20 -- --local
 ```
 
 macOS, when the platform has wheels for the pinned versions:
@@ -33,7 +33,7 @@ macOS, when the platform has wheels for the pinned versions:
 python3.10 -m venv .venv
 . .venv/bin/activate
 python -m pip install '.[app,raster]'
-python -m streamlit run app.py --server.address=127.0.0.1
+python -m streamlit run app.py --server.address=127.0.0.1 --server.maxUploadSize=20 -- --local
 ```
 
 For a checkpoint-free install using only the app and vector dependencies, use `.[app]`. The full regression suite uses the raster dependency group for projection and tiling checks. On Linux use the pinned lock in the README. [Official PyTorch wheel matrix](https://pytorch.org/get-started/previous-versions/#v271).

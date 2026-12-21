@@ -1,6 +1,6 @@
 **
 !Dockerfile
-!requirements.txt
+!requirements-local-py310.txt
 !pyproject.toml
 !LICENSE
 !THIRD_PARTY_NOTICES.md

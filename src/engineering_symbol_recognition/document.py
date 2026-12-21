@@ -6,7 +6,7 @@ from io import BytesIO
 from pathlib import Path
 import math
 
-import fitz
+import pymupdf as fitz
 import numpy as np
 import cv2
 from PIL import Image, UnidentifiedImageError

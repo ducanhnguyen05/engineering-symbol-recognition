@@ -3,7 +3,7 @@ from dataclasses import dataclass
 import re
 import time
 
-import fitz
+import pymupdf as fitz
 import numpy as np
 
 from .options import STANDARD, InputLimitError

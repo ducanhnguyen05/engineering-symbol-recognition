@@ -13,8 +13,8 @@ RUN apt-get update \
     && groupadd --gid 10001 esr \
     && useradd --uid 10001 --gid 10001 --create-home --shell /usr/sbin/nologin esr
 
-COPY requirements.txt pyproject.toml LICENSE THIRD_PARTY_NOTICES.md ./
-RUN python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
+COPY requirements-local-py310.txt pyproject.toml LICENSE THIRD_PARTY_NOTICES.md ./
+RUN python -m pip install --only-binary=:all: --require-hashes -r requirements-local-py310.txt
 COPY src/ src/
 RUN python -m pip install --no-deps --no-build-isolation . \
     && python -m pip check
@@ -25,4 +25,4 @@ COPY samples/ samples/
 
 USER 10001:10001
 EXPOSE 8501
-ENTRYPOINT ["python", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true", "--browser.gatherUsageStats=false"]
+ENTRYPOINT ["python", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true", "--browser.gatherUsageStats=false", "--server.maxUploadSize=20", "--", "--local"]

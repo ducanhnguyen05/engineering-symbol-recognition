@@ -1,13 +1,21 @@
-"""Local Streamlit interface for the standalone inference engine."""
+"""Streamlit interface for the checkpoint-free demo and local application."""
 
+from argparse import ArgumentParser
 from collections import Counter
 from html import escape
 import os
 from pathlib import Path
+import sys
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import streamlit as st
+
+ROOT = Path(__file__).resolve().parent
+# Community Cloud installs dependencies, then executes this file from the checkout.
+SOURCE_DIR = str(ROOT / "src")
+if SOURCE_DIR not in sys.path:
+    sys.path.insert(0, SOURCE_DIR)
 
 from engineering_symbol_recognition import (
     AnalysisOptions, Engine, InputError, ModelConfig, ModelIntegrityError, ModelUnavailableError,
@@ -19,7 +27,6 @@ from ui.cp32_controls import (
     cancel_job, clear_region, filtered_preview, large_available, picker, region_outline, select_options, start_job,
 )
 
-ROOT = Path(__file__).resolve().parent
 SAMPLES = {
     "Sample A · Native vector drawing": "abstract_vector.pdf",
     "Sample B · Raster-only drawing": "abstract_raster_only.pdf",
@@ -27,6 +34,8 @@ SAMPLES = {
 }
 if (ROOT / "samples/electrical/innerscene-apartment.pdf").exists():
     SAMPLES["Electrical · Apartment plan"] = "electrical/innerscene-apartment.pdf"
+PUBLIC_SAMPLES = {label: filename for label, filename in SAMPLES.items() if filename != "abstract_raster_only.pdf"}
+SOURCE_URL = "https://github.com/ducanhnguyen05/engineering-symbol-recognition/tree/streamlit-cloud"
 ABSTRACT_GALLERY = "Abstract fixture"
 NO_GALLERY = "No reference recognition"
 ELECTRICAL_GALLERY = "Innerscene electrical · review only"
@@ -196,7 +205,7 @@ def _numbers(values):
     ) + '</dl>'
 
 
-def research_page():
+def research_page(*, public_demo=False):
     st.header("Research results")
     st.caption("Historical BIM-2 benchmarks on frozen datasets and models")
     recall = _bars((
@@ -251,6 +260,13 @@ def research_page():
           </article>
         </div>
     """)
+    if public_demo:
+        with st.expander("Local detection and segmentation"):
+            detection, segmentation = st.columns(2)
+            detection.image(str(ROOT / "docs/images/detailed-raster-detection.png"),
+                            caption="Local A17 detection on the Innerscene apartment plan", width="stretch")
+            segmentation.image(str(ROOT / "docs/images/detailed-segmentation.png"),
+                               caption="Local B17 instance segmentation on the Innerscene apartment plan", width="stretch")
 
 
 def _source(kind):
@@ -301,25 +317,32 @@ def _active_job():
         st.rerun()
 
 
-def sidebar(engine):
+def sidebar(engine, *, public_demo):
     st.sidebar.subheader("Document")
-    profiles = {"Standard": "standard"}
-    if large_available():
-        profiles["Large drawing"] = "large"
-    profile = profiles[st.sidebar.selectbox("Processing profile", list(profiles))]
+    profile = "standard"
+    if public_demo:
+        st.sidebar.caption("Standard profile · built-in drawings only")
+    else:
+        profiles = {"Standard": "standard"}
+        if large_available():
+            profiles["Large drawing"] = "large"
+        profile = profiles[st.sidebar.selectbox("Processing profile", list(profiles))]
     preview_options = AnalysisOptions(profile)
-    sample = st.sidebar.selectbox("Built-in sample", SAMPLES.keys(), key="sample",
+    samples = PUBLIC_SAMPLES if public_demo else SAMPLES
+    sample = st.sidebar.selectbox("Built-in sample", samples.keys(), key="sample",
                                   on_change=_source, args=("sample",))
-    uploaded = st.sidebar.file_uploader("Upload PDF, PNG or JPEG", type=["pdf", "png", "jpg", "jpeg"],
-                                         help="The app processes drawing files locally.",
-                                         on_change=_source, args=("upload",), key="drawing_upload")
+    uploaded = None
+    if not public_demo:
+        uploaded = st.sidebar.file_uploader("Upload PDF, PNG or JPEG", type=["pdf", "png", "jpg", "jpeg"],
+                                             help="The app processes drawing files locally.",
+                                             on_change=_source, args=("upload",), key="drawing_upload")
     use_upload = uploaded is not None and st.session_state.get("source_kind", "upload") == "upload"
     if uploaded is not None:
         next_kind = "sample" if use_upload else "upload"
         button = "Use built-in sample" if use_upload else "Use uploaded document"
         st.sidebar.button(button, on_click=_source, args=(next_kind,), width="stretch")
-    source = uploaded.getvalue() if use_upload else (ROOT / "samples" / SAMPLES[sample]).read_bytes()
-    filename = uploaded.name if use_upload else SAMPLES[sample].rsplit("/", 1)[-1]
+    source = uploaded.getvalue() if use_upload else (ROOT / "samples" / samples[sample]).read_bytes()
+    filename = uploaded.name if use_upload else samples[sample].rsplit("/", 1)[-1]
     name = "Uploaded drawing" if use_upload else sample
     if use_upload:
         st.sidebar.text(filename)
@@ -362,8 +385,13 @@ def sidebar(engine):
         preview = cached[1]
 
     st.sidebar.subheader("Inference")
-    chosen_name = st.sidebar.selectbox("Inference mode", list(MODE_NAMES.values()), key="mode")
-    mode = next(key for key, name_in_ui in MODE_NAMES.items() if name_in_ui == chosen_name)
+    if public_demo:
+        mode = "vector"
+        st.sidebar.caption("Vector recognition")
+        st.sidebar.caption("Detection and segmentation require local A17 and B17 checkpoints.")
+    else:
+        chosen_name = st.sidebar.selectbox("Inference mode", list(MODE_NAMES.values()), key="mode")
+        mode = next(key for key, name_in_ui in MODE_NAMES.items() if name_in_ui == chosen_name)
     status = engine.availability()
     disabled = preview is None or not status[mode]["available"] or (mode == "vector" and info["format"] != "PDF")
     st.sidebar.caption(f"{info['format']} · {info['page_count']} page{'s' if info['page_count'] != 1 else ''}")
@@ -377,7 +405,7 @@ def sidebar(engine):
     if not gallery_path(ELECTRICAL_GALLERY).is_file():
         galleries.remove(ELECTRICAL_GALLERY)
     default = (NO_GALLERY if use_upload else
-               ELECTRICAL_GALLERY if SAMPLES[sample].startswith("electrical/") and ELECTRICAL_GALLERY in galleries else
+               ELECTRICAL_GALLERY if samples[sample].startswith("electrical/") and ELECTRICAL_GALLERY in galleries else
                ABSTRACT_GALLERY)
     gallery_name = st.sidebar.selectbox("Reference library", galleries, index=galleries.index(default),
                                         key=f"gallery_{info['sha256']}_{use_upload}")
@@ -386,7 +414,7 @@ def sidebar(engine):
     if preview is None:
         settings, selected, numerical, estimate = preview_options, False, False, None
     else:
-        settings, selected, numerical, estimate = select_options(preview, profile, mode)
+        settings, selected, numerical, estimate = select_options(preview, profile, mode, public_demo=public_demo)
     st.sidebar.subheader("Advanced options")
     with st.sidebar.expander("Model availability"):
         st.write("Vector geometry · available for PDFs")
@@ -621,7 +649,7 @@ def result_panel(result, source_name):
             inspector(result, records.get(candidate_id))
 
 
-def main():
+def main(*, public_demo=True):
     st.html("""
         <header class="esr-header">
           <div>
@@ -632,11 +660,13 @@ def main():
         </header>
     """)
     section = st.sidebar.radio("Workspace", ["Analysis", "Research results"], key="section")
+    if public_demo:
+        st.sidebar.markdown(f"[Source code (AGPL-3.0)]({SOURCE_URL})")
     if section == "Research results":
-        research_page()
+        research_page(public_demo=public_demo)
         return
-    engine = engine_for(os.environ.get("ESR_MODEL_DIR"))
-    active = sidebar(engine)
+    engine = engine_for(None if public_demo else os.environ.get("ESR_MODEL_DIR"))
+    active = sidebar(engine, public_demo=public_demo)
     if "analysis" in st.session_state:
         with st.container(key=f"analysis_run_{st.session_state['run_serial']}"):
             result_panel(st.session_state["analysis"], st.session_state["analysis_name"])
@@ -665,4 +695,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--local", action="store_true", help="Enable the trusted local workflow.")
+    main(public_demo=not parser.parse_args().local)
