@@ -42,7 +42,7 @@ A fresh CPython 3.12.16 Linux x86-64 environment installed wheels from the branc
 
 - **Engine.** Thirteen applicable drawing and Vector regression tests passed. A17 and B17 raised their specific missing-checkpoint errors from the engine and DINOv2 availability was false without any learned imports. Raster algorithm tests and the invalid-checkpoint case use the full local stack. The Python 3.10 suite passed 24 cases with one expected learned integration skip.
 - **Chromium.** Verified health and startup, fixed public controls even with the Large environment flag set, all three native drawings, interactive region drag, geometric references, both downloads, local model requirements, research results, both full-local captures, and zero external page requests. The Python 3.10 checkpoint-free browser check also passed when launched in the explicitly local mode.
-- **Streamlit process memory.** 53.7 MiB RSS at the health check before browser use, 292.0 MiB peak RSS and 278.3 MiB RSS immediately after the final three-sample browser run. Linux `VmRSS` and `VmHWM` measured the app process only. The browser ran separately. These values describe one session on the verification host.
+- **Streamlit process memory.** The pip-installed environment recorded 53.7 MiB RSS at startup, 292.0 MiB peak and 278.3 MiB after the three-sample browser run. The same browser checks also passed from a fresh GitHub clone with a separately uv-installed environment, recording 59.7 MiB at startup, 379.3 MiB peak and 372.1 MiB after the run. The two environments resolved identical package versions. Linux `VmRSS` and `VmHWM` measured the app process only. Each run used one session on the verification host.
 
 ### Vector parity against v0.1.0
 
